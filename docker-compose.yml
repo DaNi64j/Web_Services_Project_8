@@ -1,0 +1,14 @@
+services:
+  utility-billing:
+    build: .
+    container_name: utility-billing-api
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: "Data Source=/app/data/utility_billing.db"
+    volumes:
+      - billing_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  billing_data:
