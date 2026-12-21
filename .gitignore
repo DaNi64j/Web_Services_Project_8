@@ -1,0 +1,11 @@
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
